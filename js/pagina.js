@@ -164,7 +164,7 @@ if (!matchMedia("(prefers-reduced-motion: reduce)").matches)
   new IntersectionObserver(([en]) => { const v = $("video"); if (en.isIntersecting) v.play().catch(() => {}); else v.pause(); }, { threshold:.4 }).observe($("video"));
 
 /* ---------- fotos ---------- */
-const TOTAL_FOTOS = 34;
+const TOTAL_FOTOS = 38;
 const principales = [...document.querySelectorAll("#fotos figure")].map(f => ({ src:f.querySelector("img").getAttribute("src"), alt:f.querySelector("img").alt, texto:f.querySelector("figcaption").textContent }));
 const galeria = Array.from({ length:TOTAL_FOTOS }, (_, i) => ({ src:`img/galeria/taller-${String(i + 1).padStart(2, "0")}.webp`, alt:`Trabajo en el taller, foto ${i + 1}`, texto:`Foto ${i + 1} de ${TOTAL_FOTOS}` }));
 const verMas = $("verMas"), masFotos = $("masFotos");
