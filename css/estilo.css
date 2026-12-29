@@ -193,6 +193,8 @@ h3{font-size:1.9rem;font-weight:700;line-height:1.05}
 .contacto dd{font-size:1.25rem;line-height:1.4}
 .contacto dd a{font-weight:700;text-underline-offset:4px}
 .horario{display:grid;grid-template-columns:auto 1fr;gap:2px 24px}
+.guia{margin:14px 0 18px;max-width:46ch}
+.guia a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .mapa{margin-top:28px;height:280px;width:100%;border:0;border-radius:6px;background:#1C1C1C}
 .contacto .btn-linea{margin-top:28px}
 form{align-self:start;display:grid;gap:18px;padding:36px;background:var(--fondo);color:var(--letra);border-radius:6px}

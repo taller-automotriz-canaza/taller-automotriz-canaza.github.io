@@ -15,7 +15,7 @@ const WHATSAPP = "59167937042";
 /* 0 = domingo, 1 = lunes … 6 = sábado. null = cerrado */
 const HORARIO = { 0:null, 1:[8,18], 2:[8,18], 3:[8,18], 4:[8,18], 5:[8,18], 6:[8.5,15] };
 
-const UBICACION = "";
+const UBICACION = "-17.6117,-67.2550"; // zona del peaje de Caracollo: falta el punto exacto de la puerta
 
 const OPINIONES = [
   // { nombre:"Nombre del cliente", auto:"Toyota Corolla", estrellas:5, texto:"Lo que escribió el cliente." },
@@ -29,7 +29,7 @@ document.querySelectorAll(".js-wa").forEach(a => { a.href = wa(a.dataset.msg); a
 
 if (UBICACION){
   const u = encodeURIComponent(UBICACION);
-  $("mapa").src = `https://www.google.com/maps?q=${u}&z=17&output=embed`; $("mapa").hidden = false;
+  $("mapa").src = `https://www.google.com/maps?q=${u}&z=15&output=embed`; $("mapa").hidden = false;
   document.querySelectorAll(".js-mapa").forEach(a => { a.href = `https://www.google.com/maps/dir/?api=1&destination=${u}`; a.textContent = a.dataset.ruta; });
 }
 
